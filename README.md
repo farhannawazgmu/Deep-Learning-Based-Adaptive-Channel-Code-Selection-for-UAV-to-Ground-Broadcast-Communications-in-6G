@@ -5,7 +5,7 @@ Farhan Nawaz and Manju Nagesh. George Mason University.
 A drone flies over a cluster of ground sensors and broadcasts one common message to all of them. In each short time slot, it must pick one channel code setting for the whole cluster. 
 We use deep learning models to pick this setting, and we show that a model that looks ahead beats a model that only reacts.
 
-## What is in this folder
+## What is in this folder:
 
 **Codes**
 * `main.ipynb` the main notebook. Run this. It calls the helper files for each task.
