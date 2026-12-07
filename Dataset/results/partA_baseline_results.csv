@@ -1,0 +1,4 @@
+method,coverage,meet90,rate,energy
+Random,83.7,72.1,0.5,18724.0
+Fixed,85.7,74.0,0.5,16384.0
+Reactive (MLP),92.9,71.9,0.62,7093.0

@@ -1,0 +1,6 @@
+method,throughput,rate,coverage,energy
+Random,0.395,0.5,83.7,18724.0
+Fixed,0.429,0.5,85.7,16384.0
+Reactive (MLP),0.592,0.65,90.2,12640.0
+Predictive (CNN),0.612,0.66,91.9,13458.0
+Predictive (LSTM),0.613,0.65,92.8,12303.0

@@ -1,0 +1,6 @@
+method,maxmin_rate,all_served,coverage,rate,energy
+Random,0.305,68.3,83.7,0.5,18724.0
+Fixed,0.349,69.9,85.7,0.5,16384.0
+Reactive (MLP),0.445,72.8,95.4,0.59,4774.0
+Predictive (CNN),0.512,80.5,97.7,0.6,7149.0
+Predictive (LSTM),0.545,87.1,98.6,0.6,7532.0
